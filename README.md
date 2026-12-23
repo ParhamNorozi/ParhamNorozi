@@ -38,6 +38,6 @@ I design and build scalable, secure, and high-reliability backend systems using 
 <br/>
 
 <div align="center">
-  <img height="145" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F0F6FC&icon_color=58A6FF&text_color=8B949E" alt="GitHub Stats" />
-  <img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=F0F6FC&text_color=8B949E" alt="Top Languages" />
+  <img height="145" src="https://github-readme-stats.vercel.app/api?username=ParhamNorozi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F0F6FC&icon_color=58A6FF&text_color=8B949E" alt="GitHub Stats" />
+  <img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParhamNorozi&layout=compact&hide_border=true&bg_color=0D1117&title_color=F0F6FC&text_color=8B949E" alt="Top Languages" />
 </div>
