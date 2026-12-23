@@ -21,4 +21,5 @@ I specialize in **Algorithms & Data Structures**, **System Design**, **Software 
 
 #### Let's connect
 #### Let's connect
-[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [parham.norozi0535@gmail.com](mailto:parham.norozi0535@gmail.com) · 
+#### Let's connect
+[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=parham.norozi0535@gmail.com) 
