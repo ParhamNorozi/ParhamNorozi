@@ -20,4 +20,4 @@ I specialize in **Algorithms & Data Structures**, **System Design**, **Software 
 </p>
 
 #### Let's connect
-[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:parham.norozi0535@gmail.com) · [Portfolio](https://YOUR_PORTFOLIO.com)
+[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:parham.norozi0535@gmail.com) .
