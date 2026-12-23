@@ -3,7 +3,7 @@
 Python · Django · Backend Development
 
 <a href="https://www.linkedin.com/in/parham-norozi-4a7798384"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Based%20on-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Backend-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Backend" />
 
 </div>
 
@@ -12,7 +12,9 @@ Python · Django · Backend Development
 
 About
 
-I'm a Python Backend Developer focused on building with Python and Django. My toolkit also includes Linux, Git, and GitHub, along with HTML and CSS. I care about writing clear code, learning consistently, and building useful software.
+I'm a Python Backend Developer with a focus on Python and Django. I enjoy solving problems, writing clear and maintainable code, and continuously strengthening my software development skills. My toolkit includes Linux, Git, and GitHub, along with HTML and CSS.
+
+I'm always open to learning, collaborating, and contributing to meaningful software projects.
 
 Skills
 
