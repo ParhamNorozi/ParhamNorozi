@@ -1,6 +1,6 @@
 ### Hey, I'm Parham 👋
 
-I'm a **Python Backend Engineer** who builds scalable, secure, and high-reliability systems—and enjoys solving challenging engineering problems from first principles.
+I'm a **Software Engineer** who builds scalable, secure, and high-reliability systems—and enjoys solving challenging engineering problems from first principles.
 
 I specialize in **Algorithms & Data Structures**, **System Design**, **Software Architecture**, **Security Engineering**, and **Distributed Systems**.
 
