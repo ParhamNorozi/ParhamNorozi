@@ -4,7 +4,7 @@ I'm a **Software Engineer** who builds scalable, secure, and high-reliability sy
 
 I specialize in **Algorithms & Data Structures**, **System Design**, **Software Architecture**, **Security Engineering**, and **Distributed Systems**.
 
-#### Stack
+#### Stack  
 
 <p>
   <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
