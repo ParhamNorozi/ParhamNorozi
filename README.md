@@ -19,7 +19,6 @@ I specialize in **Algorithms & Data Structures**, **System Design**, **Software 
   <img src="https://img.shields.io/badge/CI/CD-161B22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="CI/CD" />
 </p>
                 
-#### Let's connect
 
 #### Let's connect
 
