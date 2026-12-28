@@ -23,7 +23,6 @@ I specialize in **Algorithms & Data Structures**, **System Design**, **Software 
 #### Let's connect
 
 [LinkedIn](https://www.linkedin.com/in/parham-norozi-4a7798384) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=parham.norozi0535@gmail.com)
-.
 
     
 
