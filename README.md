@@ -4,7 +4,7 @@ I'm a **Software Engineer** who builds scalable, secure, and high-reliability sy
 
 I specialize in **Algorithms & Data Structures**, **System Design**, **Software Architecture**, **Security Engineering**, and **Distributed Systems**.
 
-#### Stack :.
+#### Stack :
 
 <p>
   <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
@@ -24,9 +24,9 @@ I specialize in **Algorithms & Data Structures**, **System Design**, **Software 
 
 [LinkedIn](https://www.linkedin.com/in/parham-norozi-4a7798384) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=parham.norozi0535@gmail.com)
 
-    
+    :::::::::::::::::
 
-
+ییییی
 
 
 
